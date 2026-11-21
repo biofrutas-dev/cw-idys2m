@@ -1,0 +1,44 @@
+.textoplano {
+	font-family: "Comic Sans MS";
+	font-size: 16px;
+	color: #33FF00;
+}
+.textotablas {
+	font-family: "Comic Sans MS";
+	font-size: 14px;
+	font-weight: bold;
+	color: #FFFF00;
+	text-align: center;
+
+}
+.grupoconc {
+	font-family: "Bremen Bd BT";
+	font-size: 13px;
+	color: #993300;
+	cursor: auto;
+	font-weight: normal;
+
+
+
+
+
+}
+.datosconc {
+	font-family: "AvantGarde Bk BT";
+	font-size: 11px;
+	color: #666666;
+	font-weight: bolder;
+
+}
+.INFOCONC {
+	font-family: "BankGothic Md BT";
+	font-size: 11px;
+	color: #666666;
+	text-transform: uppercase;
+	font-weight: normal;
+
+
+}
+a {
+	cursor: hand;
+}
