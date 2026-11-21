@@ -20,6 +20,7 @@ Start-Process "$env:ProgramFiles\BraveSoftware\Brave-Browser\Application\brave.e
 - `colegas.html`
 - `darkness.html`
 - `deguarf.html`
+- `demet.html` — versión original del 13‑12‑2003 (añadida en la segunda búsqueda)
 - `drela.html`
 - `fotobio.html`
 - `fuckface.html`
@@ -57,7 +58,7 @@ Start-Process "$env:ProgramFiles\BraveSoftware\Brave-Browser\Application\brave.e
 - `portada_20031020015524.html`
 - `portada_20031127132234.html`
 
-## Imágenes que faltan (29)
+## Imágenes que faltan (33)
 
 Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exactos y recarga la página; después borra el recuadro gris correspondiente o vuelve a generar la web.
 
@@ -80,6 +81,10 @@ Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exa
 | `imagenes/fotos_darkness/Dark1.jpg` | darkness.html |
 | `imagenes/fotos_darkness/Dark2.jpg` | darkness.html |
 | `imagenes/fotos_darkness/Dark3.jpg` | darkness.html |
+| `imagenes/fotos_demet/La maskota del demetin x).jpg` | demet.html |
+| `imagenes/fotos_demet/la novia de demet.jpg` | demet.html |
+| `imagenes/fotos_demet/miguel y alv.jpg` | demet.html |
+| `imagenes/fotos_demet/novia.jpg` | demet.html |
 | `imagenes/fotos_pakito/IM000102.JPG` | blacxnight.html |
 | `imagenes/fotos_pakito/IM000173.JPG` | blacxnight.html |
 | `imagenes/fotos_pakito/IM000210.JPG` | blacxnight.html |
@@ -103,7 +108,6 @@ Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exa
 | `button6.swf` | navegacion.html |
 | `button7.swf` | navegacion.html |
 | `button8.swf` | navegacion.html |
-| `demet.html` | colegas.html, index2.html |
 | `formulario_colega.doc` | colegas.html |
 | `fotostilgar.html` | windos.html |
 | `index_archivos\El Calorro.zip` | index2.html |
@@ -116,8 +120,13 @@ Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exa
 
 ## Notas
 
-- `demet.html` no se incluye: la única copia guardada es la página de aparcamiento de Dynadot (2023), no la original.
-- `index_archivos/image012.jpg` se ha descartado por el mismo motivo (era HTML de 2023).
+- `index_archivos/image012.jpg` se ha descartado: la única copia guardada es HTML del dominio aparcado (2023).
+
+## Fuentes consultadas (21‑11‑2026)
+
+- Wayback Machine (Internet Archive): consultado archivo por archivo, con `www.` y sin él y en minúsculas. Solo apareció `demet.html` original; ninguna de las imágenes de la lista existe allí.
+- Common Crawl: empieza en 2008, cuando el dominio ya estaba aparcado.
+- archive.today, Arquivo.pt y Memento Time Travel: no respondieron a las consultas (bloqueo o límite de peticiones).
 - Los `.exe` (NeGative-logo, servidores_eMule) no se descargaron por seguridad.
 - Los botones Flash (`.swf`) ya no funcionan en navegadores actuales; los contadores de ademails.com y el ranking de alababarada.com apuntan a servicios externos que ya no existen.
 - `MOLA!!!!.JPG` conserva su nombre original.
