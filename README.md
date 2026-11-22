@@ -58,7 +58,7 @@ Start-Process "$env:ProgramFiles\BraveSoftware\Brave-Browser\Application\brave.e
 - `portada_20031020015524.html`
 - `portada_20031127132234.html`
 
-## Imágenes que faltan (33)
+## Imágenes que faltan (31)
 
 Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exactos y recarga la página; después borra el recuadro gris correspondiente o vuelve a generar la web.
 
@@ -71,8 +71,6 @@ Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exa
 | `fuckface.jpg` | fuckface.html |
 | `gato.gif` | arribaderecha.html |
 | `IMAGE_24.JPG` | kuzo.html |
-| `imagenes/caloguard.gif` | fotobio.html |
-| `imagenes/chupachupa.gif` | fotobio.html |
 | `imagenes/fotos NaDDiNe/cerdito.jpg` | naddine.htm |
 | `imagenes/fotos NaDDiNe/Image019.jpg` | naddine.htm |
 | `imagenes/fotos_airam/cucu.jpg` | airam.html |
@@ -130,3 +128,5 @@ Si las encuentras en un disco antiguo, cópialas con esta ruta y este nombre exa
 - Los `.exe` (NeGative-logo, servidores_eMule) no se descargaron por seguridad.
 - Los botones Flash (`.swf`) ya no funcionan en navegadores actuales; los contadores de ademails.com y el ranking de alababarada.com apuntan a servicios externos que ya no existen.
 - `MOLA!!!!.JPG` conserva su nombre original.
+
+- `imagenes/caloguard.gif` e `imagenes/chupachupa.gif` los aportó el autor el 22‑11‑2026 (copias originales).
